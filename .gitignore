@@ -1,0 +1,4 @@
+config/secret.key
+config/properties.json
+__pycache__/
+*.log
